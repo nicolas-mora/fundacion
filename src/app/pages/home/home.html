@@ -1,0 +1,14 @@
+<div class="homepage">
+  <div class="header">
+    <app-header></app-header>
+    <div class="home-image"></div>
+  </div>
+  <div class="rescues">
+    @for (resc of rescued; track resc) {
+    <app-card [data]="resc"></app-card>
+    }
+  </div>
+  <div class="donation"></div>
+  <div class="knowledge"></div>
+  <app-footer></app-footer>
+</div>
